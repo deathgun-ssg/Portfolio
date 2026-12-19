@@ -12,7 +12,7 @@ An interactive 3D portfolio where a jet engine comes apart as you scroll, with e
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
 ![Responsive](https://img.shields.io/badge/Mobile-Responsive-ffb394?style=flat)
 
-**[View Live Site](https://YOUR-USERNAME.github.io/YOUR-REPO/)**
+**[View Live Site](https://deathgun-ssg.github.io/Portfolio/)**
 
 </div>
 
