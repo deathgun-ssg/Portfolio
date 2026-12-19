@@ -16,9 +16,9 @@ An interactive 3D portfolio where a jet engine comes apart as you scroll, with e
 
 </div>
 
-<!-- Add a preview image or GIF:
-<p align="center"><img src="preview.png" alt="Portfolio preview" width="800"></p>
--->
+<p align="center"><video src="video.mp4" width="640" height="360" controls></video>
+</p>
+
 
 ---
 
@@ -60,7 +60,7 @@ This is my personal portfolio as a cybersecurity fresher focused on penetration 
 .
 ├── index.html      # the entire site (HTML, CSS, JS and Three.js)
 ├── README.md
-└── preview.png     # optional screenshot used in this README
+└── video.mp4     # preview used in this README
 ```
 
 ## Deployment
@@ -70,7 +70,7 @@ Hosted with **GitHub Pages**:
 1. Push `index.html` to the root of the `main` branch.
 2. Open **Settings → Pages**.
 3. Set the source to **Deploy from a branch**, then choose `main` and `/ (root)`.
-4. The site goes live at `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+4. The site goes live at `https://deathgun-ssg.github.io/portfolio/`.
 
 It can also be hosted on Netlify, Vercel or Cloudflare Pages by uploading the single file.
 
@@ -82,7 +82,7 @@ Works in current versions of Chrome, Edge, Firefox and Safari, on desktop, Andro
 
 - **GitHub:** [deathgun-ssg](https://github.com/deathgun-ssg)
 - **LinkedIn:** [Sujal Singh Gaharwar](https://www.linkedin.com/in/sujal-singh-gaharwar-771992286)
-- **Email:** sgaharwar143@gmail.com
+- **Email:** roronoa.ssg@gmail.com
 
 ---
 
