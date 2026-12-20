@@ -17,7 +17,7 @@ An interactive 3D portfolio where a jet engine comes apart as you scroll, with e
 </div>
 
 
-<p align="center"><video src="video.mp4" width="640" height="360" controls></video>
+<p align="center"><video src="https://github.com/deathgun-ssg/Portfolio/blob/main/video.mp4" width="640" height="360" controls></video>
 </p>
 
 ---
